@@ -1,0 +1,20 @@
+2026-04-22 01:32:24,306 | INFO | Placing MARKET order | BUY 0.001 BTCUSDT
+2026-04-22 01:32:24,307 | DEBUG | Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776846744307, 'recvWindow': 5000, 'signature': '1f2f32c512b5b25cfa1c2278ce32e4a006a339dbc2383735dc1332da629b0afa'}
+2026-04-22 01:32:24,918 | DEBUG | Response: 401 | {"code":-2014,"msg":"API-key format invalid."}
+2026-04-22 01:32:24,918 | ERROR | Binance error [-2014]: API-key format invalid.
+2026-04-22 01:32:59,402 | INFO | Placing MARKET order | BUY 0.001 BTCUSDT
+2026-04-22 01:32:59,405 | DEBUG | Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776846779405, 'recvWindow': 5000, 'signature': '0370c8e2a6a5bc7dbbc9457bce42f76b8518f69a11d4e4208391f434123bfea3'}
+2026-04-22 01:32:59,975 | DEBUG | Response: 400 | {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-04-22 01:32:59,976 | ERROR | Binance error [-1021]: Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:05:03,017 | INFO | Placing MARKET order | BUY 0.001 BTCUSDT
+2026-04-22 14:05:03,018 | DEBUG | Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776846903017, 'recvWindow': 5000, 'signature': '07345d52aaa2bbe179f649a140a9f458f49ac91f7b639e8a44a07b24cab570d8'}
+2026-04-22 14:05:03,835 | DEBUG | Response: 400 | {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-04-22 14:05:03,836 | ERROR | Binance error [-1021]: Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:05:09,966 | INFO | Placing MARKET order | BUY 0.001 BTCUSDT
+2026-04-22 14:05:09,966 | DEBUG | Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776846909966, 'recvWindow': 5000, 'signature': '3cbdfe5f0cbd676dff7105515d5cc2e58a9fe4f97aede980717f6a8e0c76a7dd'}
+2026-04-22 14:05:10,495 | DEBUG | Response: 400 | {"code":-1021,"msg":"Timestamp for this request was 1000ms ahead of the server's time."}
+2026-04-22 14:05:10,496 | ERROR | Binance error [-1021]: Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-22 14:08:08,760 | INFO | Placing MARKET order | BUY 0.001 BTCUSDT
+2026-04-22 14:08:09,413 | DEBUG | Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776847084657, 'recvWindow': 5000, 'signature': '8188d91b97cc03155bed060a01179f6a12319fab62ec468e161b255d3d72c2f2'}
+2026-04-22 14:08:09,548 | DEBUG | Response: 200 | {"orderId":13060725578,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"8aKEvEmFQwTAGFNB5m9RgG","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-04-22 14:08:09,548 | INFO | Order placed | ID: 13060725578 | Status: NEW
